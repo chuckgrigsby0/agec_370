@@ -10,6 +10,7 @@ Data files for AGEC 370 homework notebooks.
 |---|---|---|---|---|
 | `hogs_production_price.csv` | U.S. hog production, price received, and CPI | 1988 to 2025 | USDA NASS, BLS | October 24, 2026 |
 | `corn_production_price.csv` | U.S. corn production, price received, and CPI | 1913 to 2025 | USDA NASS, BLS | October 24, 2026 |
+| `corn_planted_acres.csv` | U.S. corn planted acres | 1960 to 2025 | USDA NASS | October 25, 2026 |
 
 ## Dataset details
 
@@ -34,6 +35,15 @@ One row per year. Production is for the calendar year. The price is the marketin
 | `production_billion_bu` | U.S. corn production | Billion bushels |
 | `nominal_price` | Marketing year average price received by U.S. corn producers | Dollars per bushel |
 | `annual_avg_cpi` | CPI-U, all items, annual average | Index (1982-84 = 100) |
+
+### `corn_planted_acres.csv`
+
+One row per year. Planted acres are the final annual estimate for the crop year. Merge with `corn_production_price.csv` on `year` to relate planted acres to prices.
+
+| Column | Description | Units |
+|---|---|---|
+| `year` | Crop year (calendar year of planting) | |
+| `planted_acres_million` | U.S. corn planted acres | Million acres |
 
 ## Sources
 
