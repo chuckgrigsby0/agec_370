@@ -1,6 +1,7 @@
 # Local files (tracked instead in the private repo via .git-private — see README.md)
 master_supporting_docs/
 code/notebooks_local/
+code/exam2_figures/
 .env
 CLAUDE.md
 MEMORY.md
